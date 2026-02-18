@@ -1,0 +1,588 @@
+{
+  "concept": "EN01 - Fresh Air Glow",
+  "concept_summary": "Lightness, translucence, natural light as protagonist. Crisp white base, soft sage green, low-saturation cool blue. Airy, breathable, quietly vital.",
+  "products": {
+    "lighting": [
+      {
+        "product_id": "L001",
+        "product_name": "Maxxima 2in Trimless Slim Round Recessed Anti-Glare LED Downlight",
+        "brand": "Maxxima",
+        "product_url": "https://www.homedepot.com/p/Maxxima-2-in-Trimless-Slim-Round-Recessed-Anti-Glare-LED-Downlight-White-Canless-IC-Rated-600-Lumens-5-CCT-2700K-5000K-MRL-S20855/326435054",
+        "image_url": "https://www.maxximastyle.com/media/catalog/product/m/r/mrl-s20855_main_1.jpg",
+        "price_usd": 19.99,
+        "specs": {
+          "wattage": 8,
+          "lumens": 600,
+          "cct_options": ["2700K", "3000K", "3500K", "4000K", "5000K"],
+          "cri": 90,
+          "dimmable": true,
+          "lifespan_hours": 50000,
+          "shape": "round",
+          "trim": "trimless",
+          "finish": "white"
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_cool",
+          "color_family": "white",
+          "lighting_strategy": ["recessed"],
+          "why_it_works": "Trimless design disappears into the ceiling, maintaining the clean uninterrupted plane that Fresh Air Glow demands. Anti-glare baffle diffuses light softly, echoing the concept's emphasis on gentle, non-intrusive illumination.",
+          "styling_tip": "Set CCT to 3000K for warm daylight feel. Space 3-4ft apart in grid pattern for even, shadow-free ambient wash.",
+          "pro_move": "Pair with a separate dimmer circuit from cove lighting so you can layer ambient (cove) and task (recessed) independently."
+        }
+      },
+      {
+        "product_id": "L002",
+        "product_name": "Flexfire UltraBright Accent Series LED Strip Light - Warm White 3000K",
+        "brand": "Flexfire LEDs",
+        "product_url": "https://www.flexfireleds.com/products/ultrabright-accent-white-led-strip-light/",
+        "image_url": null,
+        "image_note": "Flexfire site uses JavaScript-loaded images; visit product page directly",
+        "price_usd_range": "16.99 - 259.00",
+        "specs": {
+          "cct": "3000K",
+          "cri": 97,
+          "dimmable": true,
+          "lifespan_hours": 50000,
+          "voltage": "24V DC",
+          "max_run_length_ft": 39,
+          "warranty_years": 15,
+          "ip_rating": "IP20 (indoor)"
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "tray",
+          "tone": "light_warm",
+          "color_family": "off_white",
+          "lighting_strategy": ["cove", "linear_cove"],
+          "why_it_works": "CRI 97 renders the subtle sage-green and off-white palette with exceptional accuracy. Warm 3000K inside a tray ceiling cove creates the soft 'glow' that defines the concept — light bouncing off white surfaces feels like morning sunlight.",
+          "styling_tip": "Install inside a 10-15cm tray recess for optimal bounce. Aim strip toward ceiling, not wall, for diffused uplight effect.",
+          "pro_move": "Use aluminum LED channel with frosted diffuser to eliminate hot spots and achieve perfectly uniform wash."
+        }
+      },
+      {
+        "product_id": "L003",
+        "product_name": "PureEdge Veil Ceiling/Wall Tunable White Plaster-In LED System",
+        "brand": "PureEdge Lighting",
+        "product_url": "https://www.pureedgelighting.com/pureedge/products/veil_tunable_white.php",
+        "image_url": "https://cdn.bfldr.com/2LJNPO8Y/as/3qwfq4sjfkr4rv7px3hgg7mw/Veil_Ceiling_Wall_VECE-27K",
+        "price_usd": null,
+        "price_note": "Quote-based; sold in 1ft increments up to 8ft",
+        "specs": {
+          "cct_range": "2700K - 6500K",
+          "tunable": true,
+          "dimmable": true,
+          "voltage": "24V DC",
+          "aperture_width_inches": 3,
+          "recess_depth": "5/8 inch drywall",
+          "field_cuttable": true,
+          "paintable_backer": true,
+          "warranty_years": 5
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "flat",
+          "tone": "light_warm",
+          "color_family": "white",
+          "lighting_strategy": ["slot_recessed", "wall_wash"],
+          "why_it_works": "Plaster-in installation makes the light source completely invisible — the ceiling itself appears to emit light. This perfectly embodies Fresh Air Glow's philosophy that natural light is the true protagonist. Tunable white mimics the concept's emphasis on tones shifting with time of day.",
+          "styling_tip": "Run a single continuous line along the perimeter wall to create a subtle wall-wash that makes the room feel larger and brighter.",
+          "pro_move": "Set tunable white to auto-shift: 3500K during morning, 3000K at noon, 2700K in evening — mirrors the Fresh Air Glow narrative of light transforming with the rhythm of the day."
+        }
+      },
+      {
+        "product_id": "L004",
+        "product_name": "Mark Architectural Lighting Slot 2 LED Recessed Linear",
+        "brand": "Mark Architectural Lighting (Acuity Brands)",
+        "product_url": "https://www.acuitybrands.com/products/detail/48184/mark-architectural-lighting/slot-2-led/slot-2-recessed-linear-lighting-with-static-white-tunable-white",
+        "image_url": "https://lazmediafiles.s3.us-east-2.amazonaws.com/images/products/MAR/Mark-Architectural-SL2L_1.jpg",
+        "price_usd": null,
+        "price_note": "Specification-grade; contact dealer for pricing",
+        "specs": {
+          "aperture_width_inches": 2,
+          "cct_options": ["2700K", "3000K", "3500K", "4000K"],
+          "tunable_white_option": true,
+          "dimmable": true,
+          "lens": "flush frosted",
+          "finish": "white"
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "cool_neutral",
+          "color_family": "white",
+          "lighting_strategy": ["slot_recessed"],
+          "why_it_works": "The narrow 2-inch slot creates an architectural line of light that adds subtle rhythm to a flat ceiling without visual clutter. Flush frosted lens eliminates glare, supporting the concept's breezy, non-demanding aesthetic.",
+          "styling_tip": "Use a single slot line to define the kitchen island or dining zone boundary — creating spatial division through light rather than walls.",
+          "pro_move": "Align slot direction perpendicular to the main window wall so the artificial light line complements, rather than competes with, incoming daylight."
+        }
+      },
+      {
+        "product_id": "L005",
+        "product_name": "Muuto Ambit Pendant - White",
+        "brand": "Muuto",
+        "product_url": "https://www.lumens.com/ambit-pendant-light-by-muuto-MUUP111141.html",
+        "image_url": "https://shop.vanspecial.com/cdn/shop/products/Ambit_o25_white_WB_med-res__150_500x500.jpg",
+        "price_usd_approx": 349.00,
+        "specs": {
+          "material": "aluminum",
+          "finish": "white powder-coated",
+          "diameter_cm": 25,
+          "cord_length_cm": 400,
+          "bulb_type": "E26",
+          "recommended_cct": "2700K",
+          "dimmable": true
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "flat",
+          "tone": "light_warm",
+          "color_family": "white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "The Scandinavian-minimal white dome pendant adds a gentle focal point without heaviness. Its powder-coated matte white surface reflects ambient light softly, reinforcing the airy openness of Fresh Air Glow. The inner colored surface creates a warm, inviting pool of light over a dining table.",
+          "styling_tip": "Hang 30-34 inches above dining table surface. Use 2-3 in a linear row over a long table for rhythm without crowding.",
+          "pro_move": "Choose the white exterior version — it disappears against a white/off-white ceiling while the warm inner glow draws the eye downward to the table, creating the 'floating light' effect the concept celebrates."
+        }
+      }
+    ],
+    "ceiling_materials": [
+      {
+        "product_id": "C001",
+        "product_name": "Rockfon Artic Smooth White Acoustic Ceiling Tile",
+        "brand": "Rockfon",
+        "product_url": "https://www.rockfon.com/en-us/products/rockfon-artic/",
+        "image_url": "https://brandcommunity.rockwool.com/asset/eohT2zHI7RI2SP5xvqky5A/asset.jpg",
+        "price_note": "Approx $2-4/sqft depending on quantity",
+        "specs": {
+          "material": "stone wool",
+          "surface_finish": "smooth micro-textured white",
+          "nrc": 0.75,
+          "fire_class": "A",
+          "flame_spread_index": 0,
+          "humidity_resistance": "100% RH",
+          "sizes_mm": ["600x600", "1200x600"],
+          "thickness_mm": 15,
+          "warranty_years": 30,
+          "recyclable": true
+        },
+        "ceiling_meta": {
+          "material_type": "acoustic_panel",
+          "ceiling_form": "suspended",
+          "tone": "light_cool",
+          "color_family": "white",
+          "lighting_strategy": ["recessed", "integrated_led"],
+          "why_it_works": "Ultra-smooth white surface reflects and diffuses natural light evenly, maintaining the bright openness that Fresh Air Glow demands. Stone wool provides acoustic comfort without sacrificing visual cleanliness. 100% humidity resistance means it stays pristine in kitchens and bathrooms.",
+          "styling_tip": "Use with a concealed grid system (tegular edge) so the ceiling reads as a continuous white plane rather than a tile grid.",
+          "pro_move": "Combine with Rockfon's concealed grid to achieve a near-monolithic look. Add recessed downlights at regular intervals to maintain the seamless surface."
+        }
+      },
+      {
+        "product_id": "C002",
+        "product_name": "Meoded Tintoretto Venetian Plaster Ceiling Finish",
+        "brand": "Meoded Paint & Plaster",
+        "product_url": "https://meodedpaint.com/product/marmorino-tintoretto-lime-based-plaster/",
+        "image_url": "https://meodedpaint.com/wp-content/uploads/2024/10/Marmorino-Tintoretto-Venetian-Plaster-Matte.jpg",
+        "price_note": "Approx $8-15/sqft installed",
+        "specs": {
+          "material": "natural lime plaster",
+          "finish": "smooth matte",
+          "application": "hand-troweled multi-coat",
+          "colors_available": "custom tintable - white, off-white, warm gray",
+          "voc": "low VOC",
+          "moisture_resistant": true
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "flat",
+          "tone": "warm_neutral",
+          "color_family": "off_white",
+          "lighting_strategy": ["cove", "recessed", "pendant"],
+          "why_it_works": "Hand-applied lime plaster creates a subtle organic texture with gentle light play — no two areas reflect light identically, bringing the ceiling to life as natural light shifts throughout the day. This perfectly aligns with Fresh Air Glow's emphasis on surfaces that reflect and diffuse brightness delicately.",
+          "styling_tip": "Apply in off-white or warm white tint. The slight imperfection of hand-troweling adds depth without pattern, keeping the ceiling alive but calm.",
+          "pro_move": "Request a 'burnished' finish level for a very subtle sheen that catches morning light and creates a luminous quality — embodying the 'radiant transparency filled with light' philosophy."
+        }
+      },
+      {
+        "product_id": "C003",
+        "product_name": "USG Custom White Wood Fiber Acoustical Ceiling Panel",
+        "brand": "USG (United States Gypsum)",
+        "product_url": "https://www.usg.com/en-US/p/product/custom-white-wood-fiber-acoustical-panels-retail-4290",
+        "image_url": "https://s7d9.scene7.com/is/image/usg/custom-white-wood-fiber-acoustical-panels-main",
+        "price_note": "Budget-friendly; approx $1-2/sqft",
+        "specs": {
+          "material": "wood fiber composite",
+          "surface_finish": "smooth white painted",
+          "edge": "tongue and groove",
+          "installation": "staple-up",
+          "fire_rating": "Class A",
+          "sizes_inches": ["48x24"],
+          "thickness_inches": 0.5
+        },
+        "ceiling_meta": {
+          "material_type": "acoustic_panel",
+          "ceiling_form": "flat",
+          "tone": "neutral",
+          "color_family": "white",
+          "lighting_strategy": ["recessed", "surface_mounted"],
+          "why_it_works": "Tongue-and-groove edges create a seamless flat ceiling with no visible grid. The smooth white surface maintains the clean, open brightness that Fresh Air Glow requires, while wood fiber provides natural acoustic dampening for a quieter, more peaceful home.",
+          "styling_tip": "Paint after installation with bright white ceiling paint (flat/matte) for a perfectly uniform look that maximizes light reflection.",
+          "pro_move": "Ideal for renovating existing popcorn or textured ceilings into the smooth, light-reflecting surface Fresh Air Glow demands — staple-up directly over old ceiling."
+        }
+      },
+      {
+        "product_id": "C004",
+        "product_name": "Impact Acoustic Alto Ceiling Panel",
+        "brand": "Impact Acoustic",
+        "product_url": "https://impactacoustic.com/en/products/ceiling-panels/alto",
+        "image_url": "https://impactacoustic.com/storage/files/57f33096-2475-4084-a41b-48f45628e479/inline_15-alto-01-cam-02.png",
+        "price_note": "Premium; quote-based",
+        "specs": {
+          "material": "recycled PET felt",
+          "thickness_mm": 24,
+          "surface_finish": "smooth matte",
+          "colors": ["white", "light gray", "natural"],
+          "acoustic_performance": "high NRC",
+          "sustainability": "100% recyclable, made from recycled plastic bottles",
+          "mounting": "suspended or direct mount"
+        },
+        "ceiling_meta": {
+          "material_type": "acoustic_panel",
+          "ceiling_form": "suspended",
+          "tone": "light_cool",
+          "color_family": "white",
+          "lighting_strategy": ["recessed", "integrated_led", "pendant"],
+          "why_it_works": "Ultra-thin 24mm profile creates a sleek, weightless appearance that aligns with Fresh Air Glow's emphasis on lightness and transparency. Recycled PET material connects to the concept's natural, mindful ethos. Excellent sound absorption ensures the home feels calm and peaceful.",
+          "styling_tip": "Use in white or light gray. The matte surface absorbs harsh reflections while still maintaining brightness — perfect for spaces with large windows where glare control matters.",
+          "pro_move": "Combine individual panels in a floating cloud arrangement over a dining area, leaving gaps for pendant lights to pass through — creates visual lightness and architectural interest."
+        }
+      },
+      {
+        "product_id": "C005",
+        "product_name": "DecoCraft Flat Panel Plaster Ceiling Moulding",
+        "brand": "DecoCraft USA",
+        "product_url": "https://www.decocraftusa.com/product/plaster-flat-panel-moulding-dc409-165/",
+        "image_url": "https://www.decocraftusa.com/wp-content/uploads/2025/01/DC409-165-Main.jpg",
+        "price_note": "Mid-range; varies by panel size",
+        "specs": {
+          "material": "gypsum plaster",
+          "surface_finish": "smooth, paint-grade",
+          "installation": "adhesive + mechanical fastener",
+          "paintable": true,
+          "custom_sizes": true,
+          "fire_rating": "non-combustible"
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "panelled",
+          "tone": "warm_neutral",
+          "color_family": "off_white",
+          "lighting_strategy": ["cove", "recessed", "chandelier"],
+          "why_it_works": "Flat plaster panels create subtle tray-like divisions that add architectural depth to an otherwise plain ceiling, while maintaining the clean, smooth aesthetic Fresh Air Glow demands. Paint-grade surface allows precise color matching to walls for a cohesive, flowing look.",
+          "styling_tip": "Install with a narrow perimeter reveal (shadow gap) to create a modern floating panel effect. Paint in the same off-white as walls for visual continuity.",
+          "pro_move": "Add LED cove strips inside the shadow gap between panel and wall for a soft perimeter glow — the panel appears to hover, reinforcing the concept's 'weightless clarity' theme."
+        }
+      }
+    ],
+    "ikea": [
+      {
+        "product_id": "IKEA-L001",
+        "product_name": "STOCKHOLM 2025 Pendant Lamp - White Textile/Brass Plated",
+        "brand": "IKEA",
+        "product_url": "https://www.ikea.com/us/en/p/stockholm-2025-pendant-lamp-white-textile-brass-plated-20585996/",
+        "image_url": "https://www.ikea.com/us/en/images/products/stockholm-2025-pendant-lamp-white-textile-brass-plated__1285166_pe933237_s5.jpg",
+        "price_usd": 99.99,
+        "category": "lighting",
+        "specs": {
+          "material": "70% polyester / 30% linen shade, steel brass-plated hardware",
+          "finish": "white textile with brass accents",
+          "diameter_inches": 20,
+          "cord_length": "5ft 3in",
+          "bulb_type": "E26 LED globe opal white (sold separately)",
+          "dimmable": true,
+          "recycled_content": "min 50% recycled polypropylene plastic"
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_warm",
+          "color_family": "off_white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "The wavy linen-blend textile shade diffuses light softly and creates a warm, cozy glow — exactly the 'gentle morning light' quality Fresh Air Glow celebrates. Brass accents add subtle warmth without heaviness. The fabric's natural texture connects to the concept's emphasis on lightweight, breathable materials.",
+          "styling_tip": "Position 30-34 inches above dining table. The textile shade creates beautiful shadow patterns on nearby walls when lit at night.",
+          "pro_move": "Pair with a 2700K opal globe LED for the warmest, most diffused glow that mimics late afternoon sunlight filtering through linen curtains."
+        }
+      },
+      {
+        "product_id": "IKEA-L002",
+        "product_name": "SKYMNINGEN Pendant Lamp - White",
+        "brand": "IKEA",
+        "product_url": "https://www.ikea.com/us/en/p/skymningen-pendant-lamp-white-10528360/",
+        "image_url": "https://www.ikea.com/us/en/images/products/skymningen-pendant-lamp-white__0646186_pe704010_s5.jpg",
+        "price_usd": 149.99,
+        "category": "lighting",
+        "specs": {
+          "material": "polystyrene plastic (min 40% recycled), ABS plastic cup",
+          "finish": "white",
+          "diameter_inches": 17,
+          "height_inches": 16,
+          "cord_length": "4ft 11in",
+          "bulb_type": "E26 LED globe opal white (sold separately)",
+          "max_wattage": 22,
+          "recycled_content": "min 40% recycled plastic"
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_cool",
+          "color_family": "white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "Award-winning curved turbine shape spreads light in multiple directions like a soft breeze — perfectly echoing the 'air flowing gently through the home' narrative. Pure white form feels weightless and sculptural, reinforcing the concept's airy, transparent aesthetic.",
+          "styling_tip": "Works as a single statement piece in a bedroom or living room. Keep surrounding ceiling clean and flat to let the organic shape stand out.",
+          "pro_move": "The turbine shape naturally directs some light upward, creating a secondary ceiling wash effect that makes the room feel taller — a built-in ambient layer."
+        }
+      },
+      {
+        "product_id": "IKEA-L003",
+        "product_name": "JETSTRÖM LED Ceiling Light Panel - Smart Dimmable White Spectrum",
+        "brand": "IKEA",
+        "product_url": "https://www.ikea.com/us/en/p/jetstroem-led-ceiling-light-panel-smart-dimmable-white-spectrum-70536055/",
+        "image_url": "https://www.ikea.com/us/en/images/products/jetstroem-led-ceiling-light-panel-smart-dimmable-white-spectrum__1216583_pe912442_s5.jpg",
+        "price_usd": 119.99,
+        "category": "lighting",
+        "specs": {
+          "dimensions_inches": "24x24",
+          "cct_range": "2200K - 4000K",
+          "lumens": 4600,
+          "dimmable": true,
+          "smart": true,
+          "smart_compatibility": ["IKEA Home Smart App", "Amazon Alexa", "Apple Home", "Google Home"],
+          "hub_required": "DIRIGERA (sold separately)",
+          "lifespan_hours": 25000
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_warm",
+          "color_family": "white",
+          "lighting_strategy": ["integrated_led", "surface_mounted"],
+          "why_it_works": "Flat panel design creates an even, shadow-free wash of light across the room — mimicking the natural daylight diffusion that Fresh Air Glow prioritizes. Tunable 2200K-4000K range allows shifting from warm morning glow to cool midday clarity, matching the concept's emphasis on light transforming with the rhythm of the day.",
+          "styling_tip": "Mount flush to ceiling for maximum integration. Use the smart app to schedule color temperature shifts: warm in morning, cool at midday, warm again in evening.",
+          "pro_move": "At 4600 lumens this single panel replaces multiple recessed lights. Use in a kitchen to achieve the bright, airy feel shown in the concept inspiration images without cluttering the ceiling."
+        }
+      },
+      {
+        "product_id": "IKEA-L004",
+        "product_name": "ORMANÄS LED Light Strip - Smart Wireless Dimmable",
+        "brand": "IKEA",
+        "product_url": "https://www.ikea.com/us/en/p/ormanaes-led-light-strip-smart-wireless-dimmable-color-and-white-spectrum-20541323/",
+        "image_url": "https://www.ikea.com/us/en/images/products/ormanaes-led-light-strip-smart-wireless-dimmable-color-and-white-spectrum__1209372_pe909169_s5.jpg",
+        "price_usd": 44.99,
+        "category": "lighting",
+        "specs": {
+          "length_inches": 157,
+          "length_meters": 4,
+          "wattage": 5,
+          "cct": "color and white spectrum",
+          "dimmable": true,
+          "smart": true,
+          "smart_compatibility": ["IKEA Home Smart App", "Amazon Alexa", "Apple Home", "Google Home"],
+          "hub_required": "DIRIGERA (sold separately)",
+          "cuttable": true,
+          "self_adhesive": true
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "tray",
+          "tone": "light_warm",
+          "color_family": "white",
+          "lighting_strategy": ["cove", "linear_cove"],
+          "why_it_works": "Budget-friendly smart LED strip for cove lighting that creates the soft ambient glow Fresh Air Glow demands. Self-adhesive installation makes it easy to add indirect lighting to existing tray ceilings or crown molding recesses. Smart dimming allows the gentle, non-intrusive light levels the concept requires.",
+          "styling_tip": "Install behind crown molding or inside a tray ceiling recess aimed upward. Set to warm white (2700-3000K) for the Fresh Air Glow atmosphere.",
+          "pro_move": "At $44.99 for 4 meters, this is the most affordable entry point for cove lighting. Use two strips end-to-end for a full room perimeter. Schedule auto-dimming via the IKEA app for hands-free ambiance control."
+        }
+      },
+      {
+        "product_id": "IKEA-L005",
+        "product_name": "YTLÄGE Pendant Lamp - White",
+        "brand": "IKEA",
+        "product_url": "https://www.ikea.com/us/en/p/ytlaege-pendant-lamp-white-80574240/",
+        "image_url": "https://www.ikea.com/us/en/images/products/ytlaege-pendant-lamp-white__1248107_pe923610_s5.jpg",
+        "price_usd": null,
+        "price_note": "Check IKEA website for current pricing",
+        "category": "lighting",
+        "specs": {
+          "material": "recycled plastic (min 50%)",
+          "finish": "white",
+          "diameter_inches": 17,
+          "bulb_type": "E26 LED (max diameter 2.36in)",
+          "shape_adjustable": true,
+          "shape_modes": ["closed cylinder (cozy glow)", "open floral (full light)"]
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_cool",
+          "color_family": "white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "The transformable shape — from closed cylinder to open floral — lets you shift between intimate mood and bright openness, mirroring how Fresh Air Glow's palette transforms with the rhythm of the day. White recycled plastic is lightweight and airy, reinforcing the concept's breezy aesthetic.",
+          "styling_tip": "Use open floral shape during daytime for maximum brightness, switch to closed cylinder in the evening for cozy glow. Perfect over a reading nook or bedside.",
+          "pro_move": "The shape-shifting feature is a conversation piece that physically embodies the concept's philosophy: light is alive, not static."
+        }
+      }
+    ],
+    "zara_home": [
+      {
+        "product_id": "ZH-L001",
+        "product_name": "Small Ceiling Lamp - Oyster White Paper Pendant",
+        "brand": "Zara Home",
+        "product_url": "https://www.zara.com/us/en/small-ceiling-lamp-p44341047.html",
+        "image_url": null,
+        "price_usd": null,
+        "price_note": "Check Zara Home website for current pricing",
+        "category": "lighting",
+        "specs": {
+          "material": "paper with gold detail",
+          "finish": "ecru / oyster-white",
+          "lampshade_diameter_inches": 13.8,
+          "cable_length_inches": 41.7,
+          "bulb_included": false,
+          "max_wattage": 60
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "flat",
+          "tone": "warm_neutral",
+          "color_family": "off_white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "Paper material creates an incredibly lightweight, translucent presence that embodies Fresh Air Glow's 'weightless clarity' philosophy. When lit, the ecru paper diffuses a warm, gentle glow that feels like filtered sunlight. Gold detail adds a hint of warmth without heaviness.",
+          "styling_tip": "Hang in a cluster of 2-3 at varying heights for a sculptural cloud-like effect over a dining table or living area.",
+          "pro_move": "The paper's slight translucence means the light source is never harsh — it naturally creates the soft, diffused atmosphere the concept describes. Perfect for bedrooms where the Fresh Air Glow mood of 'quiet renewal' is most important."
+        }
+      },
+      {
+        "product_id": "ZH-L002",
+        "product_name": "Medium Pendant Lamp - Oyster White Double Leaf Paper",
+        "brand": "Zara Home",
+        "product_url": "https://www.zara.com/us/en/medium-pendant-lamp-p44391047.html",
+        "image_url": null,
+        "price_usd": null,
+        "price_note": "Check Zara Home website for current pricing",
+        "category": "lighting",
+        "specs": {
+          "material": "paper with golden detail",
+          "finish": "ecru / oyster-white",
+          "lampshade_span_inches": 24.4,
+          "cable_length_inches": 41.7,
+          "shape": "double leaf",
+          "bulb_included": false
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "flat",
+          "tone": "warm_neutral",
+          "color_family": "off_white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "The double-leaf organic form evokes natural elements — leaves catching light and air — perfectly aligned with Fresh Air Glow's nature-inspired, breathable aesthetic. The sculptural shape adds visual interest to a clean flat ceiling without adding weight or clutter.",
+          "styling_tip": "Use as a single statement piece in the center of a dining area. The leaf shape pairs beautifully with the natural wood furniture the concept recommends.",
+          "pro_move": "The 24.4-inch span provides generous light coverage. Position so the leaf forms catch daylight from a nearby window during the day — even unlit, it becomes a light-reflecting sculpture."
+        }
+      },
+      {
+        "product_id": "ZH-L003",
+        "product_name": "Linen Pendant Lamp Lampshade - Spherical",
+        "brand": "Zara Home",
+        "product_url": "https://www.zara.com/us/en/linen-pendant-lamp-lampshade-p47282592.html",
+        "image_url": null,
+        "price_usd": null,
+        "price_note": "Check Zara Home website for current pricing; available in 3 sizes",
+        "category": "lighting",
+        "specs": {
+          "material": "linen",
+          "finish": "cream / natural",
+          "shape": "spherical",
+          "sizes_available": ["small", "medium", "large"],
+          "bulb_included": false
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "flat",
+          "tone": "warm_neutral",
+          "color_family": "off_white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "Linen is a core material in the Fresh Air Glow concept — referenced as 'sheer linen curtains' that invite daylight and breeze. A linen lampshade extends this material language to the ceiling, creating visual and tactile consistency. The spherical shape is soft and non-angular, reinforcing calm and ease.",
+          "styling_tip": "Choose the size based on room scale: small for bedrooms, medium for living rooms, large for open-plan dining. The natural linen texture pairs perfectly with the concept's woven benches and natural wood furniture.",
+          "pro_move": "Linen diffuses light with a warm, organic quality that no synthetic material can replicate. This is the most 'on-concept' pendant choice — it literally embodies the 'lightweight fabrics that reinforce purity and ease' described in the Fresh Air Glow philosophy."
+        }
+      },
+      {
+        "product_id": "ZH-L004",
+        "product_name": "Large Linen Pendant Lamp",
+        "brand": "Zara Home",
+        "product_url": "https://www.zara.com/us/en/large-linen-pendant-lamp-p46109047.html",
+        "image_url": null,
+        "price_usd": null,
+        "price_note": "Check Zara Home website for current pricing",
+        "category": "lighting",
+        "specs": {
+          "material": "linen",
+          "finish": "ecru / natural",
+          "shape": "round",
+          "size": "large",
+          "bulb_included": false
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "flat",
+          "tone": "warm_neutral",
+          "color_family": "off_white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "A large-scale linen pendant creates a generous, enveloping glow that anchors the room while maintaining the concept's lightness. The natural linen weave allows some light to pass through, creating a 'radiant transparency' effect on the surrounding ceiling — embodying the concept's core philosophy.",
+          "styling_tip": "Use over a large dining table or in the center of an open-plan living area. The large scale makes a statement while the soft linen keeps it feeling approachable and calm.",
+          "pro_move": "Position near a large window so daylight illuminates the linen shade from outside during the day, creating a beautiful warm glow even when the lamp is off."
+        }
+      },
+      {
+        "product_id": "ZH-L005",
+        "product_name": "Medium Paper Pendant Lamp - White",
+        "brand": "Zara Home",
+        "product_url": "https://www.zara.com/us/en/medium-paper-pendant-lamp-p40288047.html",
+        "image_url": null,
+        "price_usd": null,
+        "price_note": "Check Zara Home website for current pricing",
+        "category": "lighting",
+        "specs": {
+          "material": "paper",
+          "finish": "white",
+          "shape": "organic round",
+          "bulb_included": false
+        },
+        "ceiling_meta": {
+          "material_type": "plaster",
+          "ceiling_form": "flat",
+          "tone": "light_cool",
+          "color_family": "white",
+          "lighting_strategy": ["pendant"],
+          "why_it_works": "Pure white paper pendant is the most minimal, airy option — it almost disappears against a white ceiling while still providing soft, diffused illumination. The paper material is inherently lightweight and translucent, making it the quintessential Fresh Air Glow lighting choice.",
+          "styling_tip": "Ideal for bedrooms where the 'quiehttp://localhost:3000/chatt renewal' atmosphere matters most. The white paper creates zero visual weight overhead.",
+          "pro_move": "Paper pendants are inexpensive enough to replace seasonally — use this flexibility to experiment with different shapes while staying within the Fresh Air Glow palette."
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "concept_code": "EN01",
+    "concept_name": "Fresh Air Glow",
+    "search_date": "2026-02-17",
+    "total_products": 20,
+    "sources": {
+      "specialty_lighting": 5,
+      "specialty_ceiling_materials": 5,
+      "ikea": 5,
+      "zara_home": 5
+    },
+    "primary_tones": ["light_warm", "light_cool", "warm_neutral"],
+    "primary_color_families": ["white", "off_white"],
+    "primary_lighting_strategies": ["recessed", "cove", "linear_cove", "slot_recessed", "pendant", "integrated_led"]
+  }
+}

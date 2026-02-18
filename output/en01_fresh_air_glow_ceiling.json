@@ -1,0 +1,176 @@
+{
+  "concept": "EN01 - Fresh Air Glow",
+  "concept_summary": "Lightness, translucence, natural light as protagonist. Crisp white base, soft sage green, low-saturation cool blue. Airy, breathable, quietly vital.",
+  "products": {
+    "lighting": [
+      {
+        "product_id": "L001",
+        "product_name": "Maxxima 4 in. Trimless Slim Round Recessed Anti-Glare LED Downlight, White, Canless IC Rated, 1000 Lumens, 5 CCT 2700K-5000K",
+        "brand": "Maxxima",
+        "product_url": "https://www.homedepot.com/p/Maxxima-4-in-Trimless-Slim-Round-Recessed-Anti-Glare-LED-Downlight-White-Canless-IC-Rated-1000-Lumens-5-CCT-2700K-5000K-MRL-S41555/326435137",
+        "image_url": "https://www.maxximastyle.com/media/catalog/product/m/r/mrl-s41555_main_1.jpg",
+        "price_usd": 56.99,
+        "specs": {
+          "wattage": 15,
+          "lumens": 1000,
+          "cct_options": ["2700K", "3000K", "3500K", "4000K", "5000K"],
+          "cri": 90,
+          "dimmable": true,
+          "shape": "round",
+          "size_inches": 4,
+          "trim": "trimless",
+          "finish": "white",
+          "ic_rated": true,
+          "canless": true
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_cool",
+          "color_family": "white",
+          "lighting_strategy": ["recessed"],
+          "room_type": ["living_room", "dining_room", "open_plan"],
+          "why_it_works": "Trimless 4-inch design disappears into the ceiling plane, preserving the clean, uninterrupted surface that Fresh Air Glow demands. The deep anti-glare baffle diffuses light softly, echoing the concept's emphasis on gentle, airy illumination.",
+          "styling_tip": "Set CCT to 3000K for a warm daylight feel. Space 4ft apart in a grid for even, shadow-free ambient wash.",
+          "pro_move": "Spackle over the trimless edge for a truly seamless ceiling — pair with a separate dimmer circuit from cove lighting to layer ambient and task independently."
+        }
+      },
+      {
+        "product_id": "L002",
+        "product_name": "HitLights COB LED Strip Lights Warm White 3000K, 16.4ft Premium High Density 24V Tape Light",
+        "brand": "HitLights",
+        "product_url": "https://www.amazon.com/HitLights-Premium-Density-Lighting-Commercial/dp/B09ZQNYKQ3",
+        "image_url": "https://hitlights.com/cdn/shop/files/premium-24v-cob-led-strip-light-single-color-ul-listed-16-4ft-ip-30-l0524v-303-1630-u-warm-white-3000k-hitlights-38287035760880.jpg",
+        "price_usd": 49.97,
+        "specs": {
+          "voltage": "24V DC",
+          "length_ft": 16.4,
+          "leds_total": 2560,
+          "lumens_per_ft": 350,
+          "cri": 90,
+          "cct": "3000K",
+          "ip_rating": "IP30",
+          "width_mm": 10,
+          "cuttable_interval_mm": 62.5,
+          "dimmable": true,
+          "dimmer_compatibility": ["ELV", "TRIAC", "DMX", "DALI", "0-10V", "RF"],
+          "ul_listed": true,
+          "power_supply_included": false
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "tray",
+          "tone": "light_warm",
+          "color_family": "white",
+          "lighting_strategy": ["linear_cove", "cove"],
+          "room_type": ["living_room", "bedroom", "open_plan"],
+          "why_it_works": "COB technology produces a seamless, dot-free light line perfect for cove lighting in a tray ceiling — reinforcing the Fresh Air Glow concept's soft, diffused luminosity without harsh points of light.",
+          "styling_tip": "Install inside a tray ceiling ledge pointing upward to bounce warm 3000K light off the ceiling surface for an ethereal glow.",
+          "pro_move": "Use an aluminum channel with a frosted diffuser for extra uniformity, even though COB strips are already nearly dot-free."
+        }
+      }
+    ],
+    "ceiling_materials": [],
+    "ikea": [
+      {
+        "product_id": "IKEA-L001",
+        "product_name": "NYMÅNE LED Pendant Lamp, wireless dimmable white spectrum/white, 15\"",
+        "brand": "IKEA",
+        "product_url": "https://www.ikea.com/us/en/p/nymane-led-pendant-lamp-wireless-dimmable-white-spectrum-white-80503832/",
+        "image_url": "https://www.ikea.com/us/en/images/products/nymane-led-pendant-lamp-wireless-dimmable-white-spectrum-white__1008045_pe826687_s5.jpg",
+        "price_usd": 99.99,
+        "specs": {
+          "diameter_inches": 15,
+          "cord_length": "4'7\"",
+          "wattage": 22,
+          "lumens": 1000,
+          "cct_options": ["2200K", "2700K", "4000K"],
+          "dimmable": true,
+          "dimmable_type": "wireless",
+          "material": "Steel, epoxy/polyester powder coating, acrylic diffuser",
+          "color": "white"
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_warm",
+          "color_family": "white",
+          "lighting_strategy": ["pendant"],
+          "room_type": ["dining_room", "living_room", "open_plan"],
+          "why_it_works": "Clean white disc pendant with integrated LED and tunable white spectrum complements the Fresh Air Glow concept's emphasis on gentle, natural-feeling light. Wireless dimming allows effortless mood control.",
+          "styling_tip": "Set to 2700K warm white over a dining table. Hang at 28-32 inches above the table surface for optimal light spread.",
+          "pro_move": "Pair with IKEA TRÅDFRI remote or smart home hub to create lighting scenes that transition from cool daylight (4000K) to warm evening glow (2200K)."
+        }
+      },
+      {
+        "product_id": "IKEA-L002",
+        "product_name": "VINDKAST Pendant Lamp, white, 20\"",
+        "brand": "IKEA",
+        "product_url": "https://www.ikea.com/us/en/p/vindkast-pendant-lamp-white-00469120/",
+        "image_url": "https://www.ikea.com/us/en/images/products/vindkast-pendant-lamp-white__0805857_pe769703_s5.jpg",
+        "price_usd": 49.99,
+        "specs": {
+          "diameter_inches": 20,
+          "cord_length": "5'3\"",
+          "max_wattage": 13,
+          "bulb_socket": "E26",
+          "bulb_included": false,
+          "material": "100% recycled polyester, polyurethane, steel with powder coating",
+          "color": "white",
+          "article_number": "004.691.20"
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_warm",
+          "color_family": "white",
+          "lighting_strategy": ["pendant"],
+          "room_type": ["bedroom", "living_room"],
+          "why_it_works": "Cloud-like organic form made from recycled polyester embodies the Fresh Air Glow concept's airy, translucent qualities. The soft diffused glow through the material creates the breathable, light-as-air atmosphere the concept demands.",
+          "styling_tip": "Use with an LED globe opal bulb (warm white 2700K) for the softest, most cloud-like glow. Hang in a bedroom or reading corner.",
+          "pro_move": "Group two or three at staggered heights for a floating cloud installation that amplifies the airy, ethereal mood."
+        }
+      }
+    ],
+    "zara_home": [
+      {
+        "product_id": "ZH-L001",
+        "product_name": "Medium Paper Pendant Lamp - White",
+        "brand": "Zara Home",
+        "product_url": "https://www.zara.com/us/en/medium-paper-pendant-lamp-p40288047.html",
+        "image_url": null,
+        "image_note": "Zara.com blocks WebFetch (403); visit product page directly for images",
+        "price_usd": null,
+        "price_note": "Zara.com blocked automated price retrieval; check product page directly",
+        "specs": {
+          "material": "paper",
+          "color": "white",
+          "size": "medium"
+        },
+        "ceiling_meta": {
+          "material_type": "drywall",
+          "ceiling_form": "flat",
+          "tone": "light_warm",
+          "color_family": "white",
+          "lighting_strategy": ["pendant"],
+          "room_type": ["bedroom", "living_room", "dining_room"],
+          "why_it_works": "Handmade paper pendant lamp brings organic texture and translucency that perfectly aligns with the Fresh Air Glow concept — light passes through the natural paper material, creating a warm, breathable glow.",
+          "styling_tip": "Hang over a dining table or bedside as a sculptural light source. Pair with warm white (2700K-3000K) bulb for the softest effect.",
+          "pro_move": "Layer with recessed or cove lighting so the paper pendant serves as a decorative focal point rather than the sole light source."
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "concept_code": "EN01",
+    "concept_name": "Fresh Air Glow",
+    "search_date": "2026-02-18",
+    "total_products": 5,
+    "sources": {
+      "specialty_lighting": 2,
+      "specialty_ceiling_materials": 0,
+      "ikea": 2,
+      "zara_home": 1
+    }
+  }
+}
